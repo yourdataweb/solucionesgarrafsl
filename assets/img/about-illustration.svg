@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Il·lustració d'un carro de neteja amb productes, draps i una fregona">
+  <title>Il·lustració d'un carro de neteja amb productes, draps i una fregona</title>
+
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbfcfc"/>
+      <stop offset="1" stop-color="#f9fafb"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b1bac3"/>
+      <stop offset="1" stop-color="#8b9399"/>
+    </linearGradient>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6e9ed"/>
+      <stop offset="1" stop-color="#cdd5db"/>
+    </linearGradient>
+    <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b7143"/>
+      <stop offset="1" stop-color="#5f4d2e"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0.5" y1="0" x2="0.72" y2="1">
+      <stop offset="0" stop-color="#fffdf6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fffdf6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#wall)"/>
+
+  <!-- floor -->
+  <rect y="452" width="800" height="148" fill="url(#floor)"/>
+  <path d="M0 452h800" stroke="#323a43" stroke-width="2"/>
+
+  <!-- window with daylight -->
+  <rect x="66" y="86" width="272" height="238" rx="10" fill="url(#win)" stroke="#939aa1" stroke-width="9"/>
+  <path d="M202 86v238M66 205h272" stroke="#939aa1" stroke-width="7"/>
+  <path d="M66 324 338 86v238Z" fill="url(#beam)"/>
+
+  <!-- picture on the wall -->
+  <rect x="566" y="104" width="150" height="106" rx="6" fill="#eaebec" stroke="#939aa1" stroke-width="6"/>
+  <path d="M590 190l34-44 26 32 20-24 26 36Z" fill="#d6c7ac"/>
+  <circle cx="676" cy="132" r="10" fill="#a98a52"/>
+
+  <!-- a floor bucket with a wringer, a mop leaning out of it, and a spray bottle:
+       the three objects that say "cleaning" without any doubt -->
+  <g>
+    <!-- bucket -->
+    <path d="M470 300h150l-16 150H486Z" fill="#c6b28d" stroke="#323a43" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M470 300h150" stroke="#323a43" stroke-width="7"/>
+    <path d="M478 344h134" stroke="#f9fafb" stroke-width="10" opacity=".55"/>
+    <!-- wringer on the rim -->
+    <rect x="504" y="272" width="84" height="30" rx="8" fill="#d6c7ac" stroke="#323a43" stroke-width="4"/>
+    <path d="M512 286h68" stroke="#323a43" stroke-width="4"/>
+    <!-- wheels -->
+    <circle cx="494" cy="452" r="12" fill="#161f29"/><circle cx="596" cy="452" r="12" fill="#161f29"/>
+    <circle cx="494" cy="452" r="4" fill="#f9fafb"/><circle cx="596" cy="452" r="4" fill="#f9fafb"/>
+  </g>
+  <g>
+    <!-- mop handle and head, angled out of the bucket -->
+    <path d="M560 292 620 96" stroke="#323a43" stroke-width="10" stroke-linecap="round"/>
+    <path d="M614 106c-16 10-30 26-38 44 18 8 38 6 52-6-2-14-6-28-14-38Z" fill="#f9fafb" stroke="#323a43" stroke-width="4" stroke-linejoin="round"/>
+    <g stroke="#f9fafb" stroke-width="5" stroke-linecap="round" opacity=".75">
+      <path d="M590 142v24M604 138v26M616 134v22"/>
+    </g>
+  </g>
+  <g>
+    <!-- spray bottle, large, on the floor to the right -->
+    <path d="M652 366h56l-6 86h-44Z" fill="#f9fafb" stroke="#323a43" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="666" y="336" width="28" height="32" rx="6" fill="#d6c7ac" stroke="#323a43" stroke-width="4"/>
+    <path d="M694 344h30" stroke="#323a43" stroke-width="7" stroke-linecap="round"/>
+    <path d="M700 336h20v-16h-20Z" fill="#a98a52" stroke="#323a43" stroke-width="3"/>
+    <path d="M658 400h44" stroke="#a98a52" stroke-width="8"/>
+  </g>
+  <g>
+    <!-- folded cloths on a low stool, left of the bucket -->
+    <rect x="376" y="392" width="84" height="12" rx="4" fill="#8b7143"/>
+    <path d="M384 404v48M452 404v48" stroke="#323a43" stroke-width="7"/>
+    <g stroke="#323a43" stroke-width="3">
+      <rect x="382" y="356" width="72" height="14" rx="3" fill="#d6c7ac"/>
+      <rect x="388" y="342" width="60" height="14" rx="3" fill="#f9fafb"/>
+      <rect x="394" y="328" width="48" height="14" rx="3" fill="#c6b28d"/>
+    </g>
+  </g>
+</svg>
