@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://solucionesgarrafsl.vilanovailageltru.info/sitemap.xml
+Sitemap: https://soluciones-garraf-sl.vilanovailageltru.info/sitemap.xml

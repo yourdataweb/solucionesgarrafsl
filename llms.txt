@@ -1,10 +1,10 @@
 # Soluciones Garraf sl
 
-> Servei a Marcel i, Carrer de Marceŀlí Gené, 10, Vilanova i la Geltrú. Soluciones Garraf sl, amb atenció directa i telèfon de contacte.
+> Servei a Marcel i, Carrer de Marceŀlí Gené, 10, , Vilanova i la Geltrú. Soluciones Garraf sl, amb atenció directa i telèfon de contacte.
 
 Servei · Vilanova i la Geltrú.
 
-Soluciones Garraf sl és servei a Marcel i, Carrer de Marceŀlí Gené, 10, a Vilanova i la Geltrú.
+Soluciones Garraf sl és servei a Marcel i, Carrer de Marceŀlí Gené, 10, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -48,11 +48,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://solucionesgarrafsl.vilanovailageltru.info/) — default
-- [Español](https://solucionesgarrafsl.vilanovailageltru.info/es/)
-- [English](https://solucionesgarrafsl.vilanovailageltru.info/en/)
+- [Català](https://soluciones-garraf-sl.vilanovailageltru.info/) — default
+- [Español](https://soluciones-garraf-sl.vilanovailageltru.info/es/)
+- [English](https://soluciones-garraf-sl.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://solucionesgarrafsl.vilanovailageltru.info
-- Sitemap: https://solucionesgarrafsl.vilanovailageltru.info/sitemap.xml
+- Home: https://soluciones-garraf-sl.vilanovailageltru.info
+- Sitemap: https://soluciones-garraf-sl.vilanovailageltru.info/sitemap.xml
